@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="shortcut icon" href="./bookmark.png" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Anton&family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=BBH+Sans+Hegarty&family=Cairo:wght@200..1000&family=Jomhuria&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pacifico&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Bookmark</title>
+  </head>
+  <body>
+    <main class="m-5">
+      <div class="container">
+        <h1 class="text-center m-5 display-5">Bookmarker</h1>
+        <hr />
+        <h2 class="text-center">
+          <i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites<i
+            class="fa-solid fa-bookmark"
+          ></i>
+        </h2>
+        <form class="m-5">
+          <label for="bookmarkName" class="pb-2 fw-semibold">
+            <i class="fa-solid fa-book-bookmark pe-2"></i>
+            Site Name</label
+          >
+          <input
+            type="text"
+            placeholder="Bookmark Name"
+            class="form-control"
+            id="bookmarkName"
+            oninput="valedateUsername()"
+          />
+          <label for="bookmarkURL" class="pb-2 fw-semibold mt-4">
+            <i class="fa-solid fa-link pe-2"></i>Site URL</label
+          >
+          <input
+            type="url"
+            placeholder="Website URL"
+            class="form-control"
+            id="bookmarkURL"
+            oninput="valedateUrl()"
+          />
+          <div class="text-center">
+            <button onclick="addData()" type="button" class="btn btn-danger mt-3 px-5">submit</button>
+          </div>
+        </form>
+        <hr>
+        <table class="bg-white w-100">
+          <thead>
+            <tr>
+              <th>Index</th>
+              <th>Website Name</th>
+              <th>Visit</th>
+              <th>Delete</th>
+            </tr>
+          </thead>
+          <tbody id="rowData">
+          </tbody>
+        </table>
+      </div>
+    </main>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
+
